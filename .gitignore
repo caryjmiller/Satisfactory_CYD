@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+__pycache__/
+
+# Personal settings: holds the Wi-Fi password
+firmware/include/config.h
